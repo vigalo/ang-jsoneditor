@@ -58,7 +58,7 @@ typings/
 # dotenv environment variables file
 .env
 
-dist/
+#dist/
 .ng_build/
 /src/ang-jsoneditor
 package-lock.json
